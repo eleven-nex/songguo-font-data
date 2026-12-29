@@ -1,0 +1,10 @@
+{
+  "sources": [
+    {
+      "name": "松果字体库",
+      "author": "松果应用坞",
+      "icon": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/icon.png",
+      "url": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts.json"
+    }
+  ]
+}
