@@ -12,7 +12,7 @@
     "多数 iPad（Pro / Air / mini / 数字系列）",
     "iPhone SE 第2、3代"
   ],
-  "latest_version": "1.1.6",
-  "update_url": "https://github.com/eleven-nex/songguo-font/releases/tag/v1.1.6",
-  "update_notes": "修复英文数字回退原字体、中文间距大：正规重建删可变表，苹方中文advance补偿"
+  "latest_version": "1.1.7",
+  "update_url": "https://github.com/eleven-nex/songguo-font/releases/tag/v1.1.7",
+  "update_notes": "修复英文数字回退原字体：SFUI只改字宽不删表，中文间距保持正常"
 }
