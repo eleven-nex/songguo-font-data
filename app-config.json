@@ -12,7 +12,7 @@
     "多数 iPad（Pro / Air / mini / 数字系列）",
     "iPhone SE 第2、3代"
   ],
-  "latest_version": "1.2.5",
+  "latest_version": "1.2.6",
   "update_url": "https://github.com/eleven-nex/songguo-font/releases",
-  "update_notes": "修复标点括号黏连（标点保持原字宽）；装新包后重新应用一次字体生效"
+  "update_notes": "云端本地统一本地拆分，修云端英文黏、标点占位宽、左括号黏、中英贴紧；装新包后重新应用一次字体生效，云端不用更新"
 }
