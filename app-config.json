@@ -1,6 +1,7 @@
 {
-  "supported_ios": "iOS 27.0–27.2.1",
+  "supported_ios": "iOS 17.0–18.7.1 / 26.0–26.0.1 / 27.0–27.2.1",
   "supported_devices": [
+    "iPhone XR / XS / XS Max（iOS 17-18）",
     "iPhone 11 / 11 Pro / 11 Pro Max",
     "iPhone 12 / 12 mini / 12 Pro / 12 Pro Max",
     "iPhone 13 / 13 mini / 13 Pro / 13 Pro Max",
@@ -8,9 +9,10 @@
     "iPhone 15 / 15 Plus / 15 Pro / 15 Pro Max",
     "iPhone 16 / 16 Plus / 16 Pro / 16 Pro Max / 16e",
     "iPhone 17 / 17 Pro / 17 Pro Max / Air",
-    "多数 iPad（Pro / Air / mini / 数字系列）"
+    "多数 iPad（Pro / Air / mini / 数字系列）",
+    "iPhone SE 第2、3代"
   ],
-  "latest_version": "1.0.0",
-  "update_url": "https://github.com/eleven-nex/songguo-font/releases",
-  "update_notes": ""
+  "latest_version": "1.1.0",
+  "update_url": "https://github.com/eleven-nex/songguo-font/releases/tag/v1.1.0",
+  "update_notes": "新增 iOS 17.0-18.7.1 / 26.0-26.0.1 支持"
 }
