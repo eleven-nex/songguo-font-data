@@ -7,211 +7,246 @@
       "name": "霞鹜文楷",
       "url": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/LXGWWenKai-SFUI.ttf",
       "format": "truetype",
-      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/LXGWWenKai-preview.ttf"
+      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/LXGWWenKai-preview.ttf",
+      "pingfang": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/LXGWWenKai-PingFangUI.ttc"
     },
     {
       "name": "得意黑",
       "url": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/SmileySans-SFUI.ttf",
       "format": "truetype",
-      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/SmileySans-preview.ttf"
+      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/SmileySans-preview.ttf",
+      "pingfang": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/SmileySans-PingFangUI.ttc"
     },
     {
       "name": "站酷快乐体",
       "url": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/ZCOOLKuaiLe-SFUI.ttf",
       "format": "truetype",
-      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/ZCOOLKuaiLe-preview.ttf"
+      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/ZCOOLKuaiLe-preview.ttf",
+      "pingfang": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/ZCOOLKuaiLe-PingFangUI.ttc"
     },
     {
       "name": "马善政",
       "url": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/MaShanZheng-SFUI.ttf",
       "format": "truetype",
-      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/MaShanZheng-preview.ttf"
+      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/MaShanZheng-preview.ttf",
+      "pingfang": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/MaShanZheng-PingFangUI.ttc"
     },
     {
       "name": "思源宋体",
       "url": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/NotoSerifSC-SFUI.ttf",
       "format": "truetype",
-      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/NotoSerifSC-preview.ttf"
+      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/NotoSerifSC-preview.ttf",
+      "pingfang": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/NotoSerifSC-PingFangUI.ttc"
     },
     {
       "name": "优设标题黑",
       "url": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/YouSheBiaoTiHei-SFUI.ttf",
       "format": "truetype",
-      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/YouSheBiaoTiHei-preview.ttf"
+      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/YouSheBiaoTiHei-preview.ttf",
+      "pingfang": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/YouSheBiaoTiHei-PingFangUI.ttc"
     },
     {
       "name": "包图小白体",
       "url": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/BaoTuXiaoBai-SFUI.ttf",
       "format": "truetype",
-      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/BaoTuXiaoBai-preview.ttf"
+      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/BaoTuXiaoBai-preview.ttf",
+      "pingfang": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/BaoTuXiaoBai-PingFangUI.ttc"
     },
     {
       "name": "千图小兔体",
       "url": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/QianTuXiaoTu-SFUI.ttf",
       "format": "truetype",
-      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/QianTuXiaoTu-preview.ttf"
+      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/QianTuXiaoTu-preview.ttf",
+      "pingfang": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/QianTuXiaoTu-PingFangUI.ttc"
     },
     {
       "name": "卓健橄榄简体",
       "url": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/ZhuoJianGanLan-SFUI.ttf",
       "format": "truetype",
-      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/ZhuoJianGanLan-preview.ttf"
+      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/ZhuoJianGanLan-preview.ttf",
+      "pingfang": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/ZhuoJianGanLan-PingFangUI.ttc"
     },
     {
       "name": "字体视界法棍体",
       "url": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/FaGunTi-SFUI.ttf",
       "format": "truetype",
-      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/FaGunTi-preview.ttf"
+      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/FaGunTi-preview.ttf",
+      "pingfang": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/FaGunTi-PingFangUI.ttc"
     },
     {
       "name": "手书体",
       "url": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/ShouShuTi-SFUI.ttf",
       "format": "truetype",
-      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/ShouShuTi-preview.ttf"
+      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/ShouShuTi-preview.ttf",
+      "pingfang": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/ShouShuTi-PingFangUI.ttc"
     },
     {
       "name": "摄图摩登小方体",
       "url": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/SheTuMoDengXiaoFang-SFUI.ttf",
       "format": "truetype",
-      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/SheTuMoDengXiaoFang-preview.ttf"
+      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/SheTuMoDengXiaoFang-preview.ttf",
+      "pingfang": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/SheTuMoDengXiaoFang-PingFangUI.ttc"
     },
     {
       "name": "杨任东竹石体",
       "url": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/YangRenDongZhuShi-SFUI.ttf",
       "format": "truetype",
-      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/YangRenDongZhuShi-preview.ttf"
+      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/YangRenDongZhuShi-preview.ttf",
+      "pingfang": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/YangRenDongZhuShi-PingFangUI.ttc"
     },
     {
       "name": "江西拙楷",
       "url": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/JiangXiZhuoKai-SFUI.ttf",
       "format": "truetype",
-      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/JiangXiZhuoKai-preview.ttf"
+      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/JiangXiZhuoKai-preview.ttf",
+      "pingfang": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/JiangXiZhuoKai-PingFangUI.ttc"
     },
     {
       "name": "清松手写体",
       "url": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/QingSongShouXie-SFUI.ttf",
       "format": "truetype",
-      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/QingSongShouXie-preview.ttf"
+      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/QingSongShouXie-preview.ttf",
+      "pingfang": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/QingSongShouXie-PingFangUI.ttc"
     },
     {
       "name": "方正黑体简体",
       "url": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/FZHei-SFUI.ttf",
       "format": "truetype",
-      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/FZHei-preview.ttf"
+      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/FZHei-preview.ttf",
+      "pingfang": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/FZHei-PingFangUI.ttc"
     },
     {
       "name": "演示夏行楷",
       "url": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/YanShiXiaXingKai-SFUI.ttf",
       "format": "truetype",
-      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/YanShiXiaXingKai-preview.ttf"
+      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/YanShiXiaXingKai-preview.ttf",
+      "pingfang": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/YanShiXiaXingKai-PingFangUI.ttc"
     },
     {
       "name": "演示悠然小楷",
       "url": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/YanShiYouRanXiaoKai-SFUI.ttf",
       "format": "truetype",
-      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/YanShiYouRanXiaoKai-preview.ttf"
+      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/YanShiYouRanXiaoKai-preview.ttf",
+      "pingfang": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/YanShiYouRanXiaoKai-PingFangUI.ttc"
     },
     {
       "name": "演示春风楷",
       "url": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/YanShiChunFengKai-SFUI.ttf",
       "format": "truetype",
-      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/YanShiChunFengKai-preview.ttf"
+      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/YanShiChunFengKai-preview.ttf",
+      "pingfang": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/YanShiChunFengKai-PingFangUI.ttc"
     },
     {
       "name": "方正仿宋简体",
       "url": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/FZFangSong-SFUI.ttf",
       "format": "truetype",
-      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/FZFangSong-preview.ttf"
+      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/FZFangSong-preview.ttf",
+      "pingfang": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/FZFangSong-PingFangUI.ttc"
     },
     {
       "name": "联盟起艺卢帅正锐黑体",
       "url": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/LuShuaiZhengRuiHei-SFUI.ttf",
       "format": "truetype",
-      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/LuShuaiZhengRuiHei-preview.ttf"
+      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/LuShuaiZhengRuiHei-preview.ttf",
+      "pingfang": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/LuShuaiZhengRuiHei-PingFangUI.ttc"
     },
     {
       "name": "贤二体",
       "url": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/XianErTi-SFUI.ttf",
       "format": "truetype",
-      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/XianErTi-preview.ttf"
+      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/XianErTi-preview.ttf",
+      "pingfang": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/XianErTi-PingFangUI.ttc"
     },
     {
       "name": "钟齐志莽行书",
       "url": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/ZhongQiZhiMangXingShu-SFUI.ttf",
       "format": "truetype",
-      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/ZhongQiZhiMangXingShu-preview.ttf"
+      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/ZhongQiZhiMangXingShu-preview.ttf",
+      "pingfang": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/ZhongQiZhiMangXingShu-PingFangUI.ttc"
     },
     {
       "name": "锐字真言体",
       "url": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/RuiZiZhenYan-SFUI.ttf",
       "format": "truetype",
-      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/RuiZiZhenYan-preview.ttf"
+      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/RuiZiZhenYan-preview.ttf",
+      "pingfang": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/RuiZiZhenYan-PingFangUI.ttc"
     },
     {
       "name": "问藏书房",
       "url": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/WenCangShuFang-SFUI.ttf",
       "format": "truetype",
-      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/WenCangShuFang-preview.ttf"
+      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/WenCangShuFang-preview.ttf",
+      "pingfang": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/WenCangShuFang-PingFangUI.ttc"
     },
     {
       "name": "庞门正道标题体",
       "url": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/PangMenBiaoTi-SFUI.ttf",
       "format": "truetype",
-      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/PangMenBiaoTi-preview.ttf"
+      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/PangMenBiaoTi-preview.ttf",
+      "pingfang": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/PangMenBiaoTi-PingFangUI.ttc"
     },
     {
       "name": "庞门正道粗书体",
       "url": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/PangMenCuShu-SFUI.ttf",
       "format": "truetype",
-      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/PangMenCuShu-preview.ttf"
+      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/PangMenCuShu-preview.ttf",
+      "pingfang": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/PangMenCuShu-PingFangUI.ttc"
     },
     {
       "name": "沐瑶软笔手写体",
       "url": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/MuYaoRuanBi-SFUI.ttf",
       "format": "truetype",
-      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/MuYaoRuanBi-preview.ttf"
+      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/MuYaoRuanBi-preview.ttf",
+      "pingfang": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/MuYaoRuanBi-PingFangUI.ttc"
     },
     {
       "name": "沐瑶随心手写体",
       "url": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/MuYaoSuiXin-SFUI.ttf",
       "format": "truetype",
-      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/MuYaoSuiXin-preview.ttf"
+      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/MuYaoSuiXin-preview.ttf",
+      "pingfang": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/MuYaoSuiXin-PingFangUI.ttc"
     },
     {
       "name": "站酷高端黑",
       "url": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/ZCOOLGaoDuanHei-SFUI.ttf",
       "format": "truetype",
-      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/ZCOOLGaoDuanHei-preview.ttf"
+      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/ZCOOLGaoDuanHei-preview.ttf",
+      "pingfang": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/ZCOOLGaoDuanHei-PingFangUI.ttc"
     },
     {
       "name": "站酷庆科黄油体",
       "url": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/ZCOOLHuangYou-SFUI.ttf",
       "format": "truetype",
-      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/ZCOOLHuangYou-preview.ttf"
+      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/ZCOOLHuangYou-preview.ttf",
+      "pingfang": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/ZCOOLHuangYou-PingFangUI.ttc"
     },
     {
       "name": "站酷文艺体",
       "url": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/ZCOOLWenYi-SFUI.ttf",
       "format": "truetype",
-      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/ZCOOLWenYi-preview.ttf"
+      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/ZCOOLWenYi-preview.ttf",
+      "pingfang": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/ZCOOLWenYi-PingFangUI.ttc"
     },
     {
       "name": "站酷酷黑体",
       "url": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/ZCOOLKuHei-SFUI.ttf",
       "format": "truetype",
-      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/ZCOOLKuHei-preview.ttf"
+      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/ZCOOLKuHei-preview.ttf",
+      "pingfang": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/ZCOOLKuHei-PingFangUI.ttc"
     },
     {
       "name": "方正楷体简体",
       "url": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/FZKai-SFUI.ttf",
       "format": "truetype",
-      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/FZKai-preview.ttf"
+      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/FZKai-preview.ttf",
+      "pingfang": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/FZKai-PingFangUI.ttc"
     },
     {
       "name": "方正书宋简体",
       "url": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/FZShuSong-SFUI.ttf",
       "format": "truetype",
-      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/FZShuSong-preview.ttf"
+      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/FZShuSong-preview.ttf",
+      "pingfang": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/FZShuSong-PingFangUI.ttc"
     }
   ]
 }
