@@ -4,14 +4,29 @@
   "repo_icon": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/fonts/icon.png",
   "fonts": [
     {
-      "name": "马善政",
-      "package": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/packages/MaShanZheng-v143.zip",
-      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/MaShanZheng-preview.ttf"
+      "name": "寒蝉全圆体",
+      "package": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/packages/ChillRoundF.zip",
+      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/ChillRoundF-preview.ttf"
     },
     {
-      "name": "霞鹜文楷",
-      "package": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/packages/LXGWWenKai-v143.zip",
-      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/LXGWWenKai-preview.ttf"
+      "name": "朱雀仿宋",
+      "package": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/packages/ZhuqueFangsong.zip",
+      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/ZhuqueFangsong-preview.ttf"
+    },
+    {
+      "name": "寒蝉高黑体",
+      "package": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/packages/ChillGSans.zip",
+      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/ChillGSans-preview.ttf"
+    },
+    {
+      "name": "龙藏体",
+      "package": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/packages/LongCang.zip",
+      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/LongCang-preview.ttf"
+    },
+    {
+      "name": "无界黑",
+      "package": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/packages/UnboundedSans.zip",
+      "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/UnboundedSans-preview.ttf"
     }
   ]
 }
