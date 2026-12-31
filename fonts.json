@@ -5,12 +5,12 @@
   "fonts": [
     {
       "name": "马善政",
-      "package": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/packages/MaShanZheng-v141.zip",
+      "package": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/packages/MaShanZheng-v142.zip",
       "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/MaShanZheng-preview.ttf"
     },
     {
       "name": "霞鹜文楷",
-      "package": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/packages/LXGWWenKai-v141.zip",
+      "package": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/packages/LXGWWenKai-v142.zip",
       "preview": "https://raw.githubusercontent.com/eleven-nex/songguo-font-data/main/previews/LXGWWenKai-preview.ttf"
     }
   ]
